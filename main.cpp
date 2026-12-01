@@ -15,9 +15,7 @@ using namespace std;
  */
 void uvodniObrazovka()
 {
-    cout<<"Vítejte ve hře hádej-číslo"<<endl;
-    cout<<"Vaším úkolem je uhodnout náhodné číslo od 1 do 1000"<<endl;
-    cout<<"Program po vašem pokusu odpoví, zda je číslo větší, menší, nebo správné"<<endl;
+ 
 }
 //* Tým 2 ***************************************************************************
 /**
@@ -25,13 +23,7 @@ void uvodniObrazovka()
  */
 void koncovaObrazovka()
 {
-    int isitenter=0;
-    cout << "***********************************" << endl;
-    cout << "*                                 *" << endl;
-    cout << "*            Konec hry            *" << endl;
-    cout << "*                                 *" << endl;
-    cout << "***********************************" << endl;
-    cin >> isitenter;
+ 
 }
 //* Tým 3 ***************************************************************************
 /**
@@ -41,18 +33,7 @@ void koncovaObrazovka()
   */
 void napisOdpovedPocitace(int cisloCloveka, int cisloPocitace)
 {
-    if (cisloCloveka > cisloPocitace)
-    {
-        cout << "Moje cislo je mensi." << endl;
-    }
-    else if (cisloCloveka < cisloPocitace)
-    {
-        cout << "Moje cislo je vetsi." << endl;
-    }
-    else
-    {
-        cout << "Trefa!" << endl;
-    }
+ 
 }
 //* Tým 4 ***************************************************************************
 /**
@@ -68,32 +49,7 @@ int vymysliNahodneCislo(int odkud, int kam)
  */
 int nactiCisloCloveka()
 {
-    int result = 0;
-    bool ok = true;
-    do {
-        ok = true;
-        string input;
-        cout << "Zadej číslo: ";
-        cin >> input;
-        result = 0;
-        int i = 0;
-        for (char c : input) {
-            if (c >= '0' && c <= '9') {
-                result = 10 * result + c - '0';
-            }
-            else {
-                ok = false;
-                cout << "'" << input << "' není číslo!\n ";
-                for (int j = 0; j < i; ++j) {
-                    cout << ' ';
-                }
-                cout << "^\n";
-                break;
-            }
-            ++ i;
-        }
-    } while(!ok);
-    return result;
+ 
 }
 //* Tým 6 ***************************************************************************
 /**
