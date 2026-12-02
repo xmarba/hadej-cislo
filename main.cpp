@@ -15,7 +15,14 @@ using namespace std;
  */
 void uvodniObrazovka()
 {
- 
+    cout << "┌──────────────────────────────────────────────────┐" << endl;
+    cout << "│             Vítejte ve hře HÁDEJ ČÍSLO           │" << endl;
+    cout << "│                                                  │" << endl;
+    cout << "│ Hádejte náhodné číslo od 1 do 1000.              │" << endl;
+    cout << "│                                                  │" << endl;
+    cout << "│ Program ihned po vašem tipu odpoví, zda je       │" << endl;
+    cout << "│ číslo větší, menší, nebo správné.                │" << endl;
+    cout << "└──────────────────────────────────────────────────┘" << endl;
 }
 //* Tým 2 ***************************************************************************
 /**
