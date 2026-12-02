@@ -8,6 +8,7 @@
 #include <iostream>
 #include <random>
 #include <chrono>
+#include <stdexcept>
 using namespace std;
 //* Tým 1 ***************************************************************************
 /**
@@ -43,7 +44,7 @@ void napisOdpovedPocitace(int cisloCloveka, int cisloPocitace)
 int vymysliNahodneCislo(int odkud, int kam)
 {
     if(odkud > kam)
-        throw std::exception("Invalid random range (start > end)!");
+        throw new std::invalid_argument("Invalid random range (start > end)!");
     kam++; // To hold onto the convention <odkud, kam)
     int rozsah = kam - odkud;
 
@@ -72,10 +73,13 @@ int nactiCisloCloveka()
  */
 bool hraNekonci(int cisloCloveka, int cisloPocitace)
 {
-    
+
 }
 //****************************************************************************
 int main() {
+    for(int i = 0; i < 100; i++)
+        std::cout << vymysliNahodneCislo(0, 1000) << std::endl;
+    /*
     int cisloCloveka, cisloPocitace;
     uvodniObrazovka();
     cisloPocitace = vymysliNahodneCislo(1,1000);
@@ -83,7 +87,8 @@ int main() {
         cisloCloveka=nactiCisloCloveka();
         napisOdpovedPocitace(cisloCloveka, cisloPocitace);
     }while(hraNekonci(cisloCloveka, cisloPocitace));
-    
+
     koncovaObrazovka();
+    */
     return 0;
 }
