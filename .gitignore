@@ -1,0 +1,19 @@
+# Local IDE settings
+.idea/
+.vscode/
+
+# Build directories
+/build/
+/cmake-build-*/
+
+# Compiled files and debug symbols
+*.o
+*.obj
+*.exe
+*.out
+*.dSYM/
+/main
+/hadej-cislo
+
+# macOS
+.DS_Store
