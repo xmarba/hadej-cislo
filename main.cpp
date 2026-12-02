@@ -33,7 +33,16 @@ void koncovaObrazovka()
   */
 void napisOdpovedPocitace(int cisloCloveka, int cisloPocitace)
 {
- 
+ if(cisloCloveka>cisloPocitace){
+cout << "Moje cislo je mensi";
+ } else {
+    if(cisloCloveka<cisloPocitace){
+        cout << "Moje cislo je vetsi";
+     } 
+      else {
+        cout << "Trefa!";
+    }
+}
 }
 //* Tým 4 ***************************************************************************
 /**
