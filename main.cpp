@@ -23,7 +23,9 @@ void uvodniObrazovka()
  */
 void koncovaObrazovka()
 {
- 
+    cout << "--------------------" <<endl<< "Dobra prace! Uhodl jsi cislo." <<endl<< "--------------------";
+    cin.get();
+
 }
 //* Tým 3 ***************************************************************************
 /**
