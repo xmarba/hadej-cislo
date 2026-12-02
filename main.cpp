@@ -64,13 +64,13 @@ bool hraNekonci(int cisloCloveka, int cisloPocitace)
 }
 //****************************************************************************
 int main() {
-    /*int cisloCloveka, cisloPocitace;
+    int cisloCloveka, cisloPocitace;
     uvodniObrazovka();
     cisloPocitace = vymysliNahodneCislo(1,1000);
     do{
         cisloCloveka=nactiCisloCloveka();
         napisOdpovedPocitace(cisloCloveka, cisloPocitace);
-    }while(hraNekonci(cisloCloveka, cisloPocitace));*/
+    }while(hraNekonci(cisloCloveka, cisloPocitace));
     
     koncovaObrazovka();
     return 0;
