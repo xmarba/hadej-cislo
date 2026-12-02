@@ -49,7 +49,11 @@ int vymysliNahodneCislo(int odkud, int kam)
  */
 int nactiCisloCloveka()
 {
- 
+ cout<<"Zadej cele cislo! ";
+ int x;
+ cin>>x;
+ cout<<endl;
+ return x
 }
 //* Tým 6 ***************************************************************************
 /**
