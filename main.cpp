@@ -77,9 +77,6 @@ bool hraNekonci(int cisloCloveka, int cisloPocitace)
 }
 //****************************************************************************
 int main() {
-    for(int i = 0; i < 100; i++)
-        std::cout << vymysliNahodneCislo(0, 1000) << std::endl;
-    /*
     int cisloCloveka, cisloPocitace;
     uvodniObrazovka();
     cisloPocitace = vymysliNahodneCislo(1,1000);
@@ -89,6 +86,5 @@ int main() {
     }while(hraNekonci(cisloCloveka, cisloPocitace));
 
     koncovaObrazovka();
-    */
     return 0;
 }
