@@ -7,6 +7,7 @@
 
 #include <iostream>
 #include <random>
+#include <chrono>
 using namespace std;
 //* Tým 1 ***************************************************************************
 /**
@@ -41,7 +42,20 @@ void napisOdpovedPocitace(int cisloCloveka, int cisloPocitace)
  */
 int vymysliNahodneCislo(int odkud, int kam)
 {
+    if(odkud > kam)
+        throw std::exception("Invalid random range (start > end)!");
+    kam++; // To hold onto the convention <odkud, kam)
+    int rozsah = kam - odkud;
 
+    unsigned long long int timestamp = std::chrono::duration_cast<std::chrono::microseconds>(std::chrono::system_clock::now().time_since_epoch()).count();
+    unsigned long long int a = (((timestamp * 17) >> 4) * 73) >> 6;
+    unsigned long long int b = ((a*a) + (4999*a)) ^ a;
+    unsigned long long int c = timestamp;
+    for(char bit = 0; bit < 64; bit++)
+        if(b & (((unsigned long long int) 1) << bit))
+            c ^= (a << bit) | (a >> (64-bit));
+
+    return ((int) (c % rozsah)) + odkud;
 }
 //* Tým 5 ***************************************************************************
 /**
