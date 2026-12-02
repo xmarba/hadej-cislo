@@ -58,7 +58,7 @@ int nactiCisloCloveka()
  */
 bool hraNekonci(int cisloCloveka, int cisloPocitace)
 {
-    
+    return cisloCloveka != cisloPocitace;
 }
 //****************************************************************************
 int main() {
